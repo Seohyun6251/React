@@ -15,14 +15,15 @@ const MainRouter = () => {
                 <NavLink to='/'>레이아웃</NavLink>
                 <NavLink to='/table'>테이블</NavLink>
                 <NavLink to='/form'>폼</NavLink>
-                <hr/>
+                <hr />
                 <Routes>
-                    <Route path='/' element={<LayoutPage/>}/>
-                    <Route path='/table' element={<TablePage/>}/>
-                    <Route path='/form' element={<FormPage/>}/>
+                    <Route path='/' element={<LayoutPage />} />
+                    <Route path='/table' element={<TablePage />} />
+                    <Route path='/form' element={<FormPage />} />
                 </Routes>
             </Container>
         </ModalProvider>
+
 
     )
 }

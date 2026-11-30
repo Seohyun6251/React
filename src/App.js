@@ -1,11 +1,14 @@
 import './App.css';
-import Component from './components11/done/MainRouter'
+import Component from './components16/practice/MainRouter' 
 
-const App = ()=> {
+const App = () => {
     return (
         <div>
-            <Component/>
+            <Component />
         </div>
     );
 }
+
+
+
 export default App;

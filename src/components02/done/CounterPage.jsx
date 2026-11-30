@@ -11,12 +11,12 @@ const CounterPage = () => {
     const onIncrease = () => {
         //number++;
         console.log(number);
-        setNumber(number+1);
+        setNumber(number + 1);
     }
     const onDecrease = () => {
         //number--;
         console.log(number);
-        setNumber(number-1);
+        setNumber(number - 1);
     }
 
     return (

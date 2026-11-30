@@ -12,8 +12,8 @@ const StudentPage = () => {
     return (
         <div className='box'>
             <h1>학생목록</h1>
-            {students.map(student=>
-                <Student student={student}/>
+            {students.map(student =>
+                <Student student={student} />
             )}
         </div>
     )
